@@ -1,0 +1,550 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+/* navbar */
+#navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 100px;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 99;
+    top: 0px;
+    width: 100vw;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+#navbar h1 {
+    font-family: "Clicker Script", cursive;
+    font-size: 35px;
+    color: white;
+
+}
+
+#navbar ul {
+    display: flex;
+    width: 40%;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+
+#navbar ul li a {
+    color:white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#navbar div a {
+    margin: 0px 10px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+#navbar div a:nth-child(2) {
+    padding: 10px;
+    color: black;
+    background-color: #f9c06a;
+    border-radius: 30px;
+
+}
+
+/* hero section styling */
+#hero {
+    height: 100vh;
+    background: url("../assets/coffee_image.png");
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0px 100px;
+    color: white;
+}
+
+#hero div {
+    width: 50vw;
+}
+
+#hero-p1 {
+    font-size: 18px;
+
+}
+
+#hero h2 {
+    font-family: "Clicker Script",cursive;
+    font-size: 180px;
+    font-weight: lighter;
+}
+
+#hero-p2 {
+    line-height: 30px;
+    font-size: 20px;
+    width: 70%;
+}
+
+button {
+    padding: 9px 12px;
+    color: black;
+    background-color: #f9c06a;
+    border-radius: 30px;
+    border: none;
+    margin-top: 10px;
+}
+
+/* Discover Section Styling */
+
+#discover {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 150px 100px;
+    gap: 100px;
+    position: relative;
+}
+
+#discover div h3 {
+    color: #603809;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+#discover div p {
+    font-size: 20px;
+    line-height: 30px;
+    width: 90%;
+    color: #707070;
+    margin-bottom: 15px;
+}
+
+#blast1 {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+
+}
+
+/* Product Section */
+
+#product-section {
+    height: 90vh;
+    padding: 20px 100px;
+    text-align: center;
+}
+
+#product-section h3{
+    color: #603809;
+    font-size: 50px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#product-section>p {
+    font-size: 18px;
+    color: #707070;
+    margin-bottom: 15px;
+
+}
+
+.product-card {
+    height: 370px;
+    width: 280px;
+    border: 1px solid #f9c06a;
+    background-color: #FFF9F1;
+    margin-top: 50px;
+    position: relative;
+}
+
+.product-card img {
+    height: 60%;    
+}
+
+.product-name {
+    color: #603809;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px;
+    text-align: center;
+}
+
+.price {
+    color: #603809;
+    font-weight: bold;
+    margin: 10px 0px;
+}
+
+.product-card button {
+    position: absolute;
+    left: 95px;
+}
+
+#card-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Feature Section*/
+
+#feature-section {
+    height: 80vh;
+    padding: 20px 100px;
+    text-align: center;
+    position: relative;
+}
+
+#feature-section h3{
+    color: #603809;
+    font-size: 50px;
+    margin-bottom: 10px;
+    text-align: center;
+    margin-top: -60px;
+}
+
+#feature-section>p {
+    font-size: 18px;
+    color: #707070;
+    margin-bottom: 15px;
+
+}
+
+.feature-card {
+    height: 284px;
+    width: 280px;
+    background-color: #FFF9F1;
+    border: 1px solid #F9C06A6B;
+    margin-top: 30px;
+}
+
+.feature {
+    color: #603809;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px;
+    text-align: center;
+}
+
+.product-benefits {
+    font-size: 18px;
+    color: #707070;
+}
+
+.benefit {
+    font-size: 18px;
+    color: #707070;   
+}
+
+#feature-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+#feature-img {
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+#joinus {
+    height: 48px;
+    width: 134px;
+    margin-top: 20px;
+}
+
+#blast2 {
+    position: absolute;
+    top: -170px;
+    right: 0px;
+}
+
+/* amazing section */
+
+#amazing {
+    height: 75vh;
+    background: url('./assets/Rectangle\ 14.png');
+    background-size: 100% 100%;
+    margin-top: 30px;
+    position: relative;
+}
+
+#amazing-child {
+    height: 100%;
+    width: 100%;
+    background-color:rgba(96, 56, 9, 0.669);
+    padding: 20px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#amazing-child div {
+    width: 50%;
+}
+
+#amazing-child div h3 {
+    font-size: 50px;
+    color: white;
+}
+
+#amazing-child div p {
+    font-size: 18px;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#coffee-mug {
+    position: relative;
+    z-index: 6;
+}
+#positioned {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+/* Feedback Section*/
+
+#feedback {
+    height: 100vh;
+    text-align: center;
+    padding: 20px 0px;
+    position: relative;
+}
+
+#feedback h3 {
+    color: #603809;
+    font-size: 50px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#feedback-des {
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 40px;
+}
+
+#feedback-card {
+    background-color: #FFF9F1;
+    height: 450px;
+    width: 70%;
+    margin: 20px auto;
+    border: 1px solid #f9c06a;
+    position: relative;
+}
+#my-img {
+    height: 100px;
+    width: 100px;
+    border-radius: 15%;
+}
+
+#quote {
+    font-size: 200px;
+    text-align: left;
+    color: #603809;
+    position: absolute;
+    top: -40px;
+    left: 30px;
+}
+
+#message {
+    font-size: 18px;
+    color: gray;
+    padding-top: 100px;
+    width: 75%;
+    margin: 0px auto;
+    line-height: 33px;
+}
+
+#feedback-card h4 {
+    color: #603809;
+    font-size: 26px;
+    margin-top: 30px;
+}
+
+#feedback-card h5 {
+    color: gray;
+    font-size: 16px;
+    font-weight: lighter;
+    margin-top: 5px;
+    margin-bottom: 40px;
+}
+
+#left-btn {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    left: -25px;
+    top: 42%;
+    border-radius: 20%;
+}
+
+#right-btn {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    right: -25px;
+    top: 42%;
+    border-radius: 20%;
+}
+
+#blast-left {
+    position: absolute;
+    transform: rotateX(180deg);
+    left: 0px;
+    bottom: 10px;
+}
+
+#blast-right {
+    position: absolute;
+    right: 0px;
+    top: 85px;
+}
+
+/* Subscribe Section */
+
+#subscribe-section {
+    background: url(./assets/Rectangle\ 14\ \(1\).png);
+    height: 48.7vh;
+    background-size: 100% 100%;
+    position: relative;
+    margin-top: -10px;
+}
+
+.subscribe-box {
+    height: 100%;
+    width: 100%;
+    background-color:rgba(96, 56, 9, 0.669);
+}
+
+.subscribe-box h3 {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    
+}
+
+.subscribe-box p {
+    color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+
+}
+
+#email {
+    color: white;
+    height: 50px;
+    width: 720px;
+    margin-left: 30%;
+    margin-top: 20px;
+
+
+}
+
+#email>input{
+    height: 100%;
+    width: 80%;
+    border: 1px solid #F9C06A6B;
+}
+
+.subscribe-btn{
+    border-radius: 5%;
+    border-top-left-radius: 0%;
+    border-bottom-left-radius: 0%;
+    height: 50px;
+    width: 120px;
+    font-weight: bold;
+    margin-left: -4px;
+}
+
+.right-coffee {
+    position: absolute;
+    right: 0px;
+    top: 36%;
+}
+
+.left-coffee {
+    position: absolute;
+    left: 0px;
+    top: 36%;
+}
+
+
+/* Footer Section */
+
+#footer-section{
+    background:
+        linear-gradient(
+            rgba(60, 33, 2, 0.942),
+            rgba(71, 38, 0, 0.507)
+        ),
+        url("./assets/footer-image.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 150px 100px 40px;
+    width: 100%;
+}
+
+#social-card h3 {
+
+    font-size: 50px;
+    font-family:"Clicker Script", cursive;
+    color: white;
+    margin-bottom: 30px;
+    font-weight: lighter;
+}
+
+#social-card>p {
+    font-size: 14px;
+    width:380px;
+    margin-bottom: 20px;
+}
+.social-image{
+    height: 24px;
+    width: 156px;
+    margin-top: 10px;
+}
+
+#about h3{
+    font-size: 28px;
+    color: white;
+   margin-bottom: 48px;
+}
+
+#company h3 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 48px;
+   
+}
+
+#contact-us h3 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 30px;
+   
+}
+
+#footer-section p {
+    margin: 15px 0px;
+    color:white;
+}
+
